@@ -642,26 +642,18 @@
             "set_number": 6,
             "date": "Enero 29, 2027",
             "cartas_reveladas": 0,
-            "total": 346,
-            "total_base": 253,
-            "total_ovr": 93,
+            "total": 18,
+            "total_base": 11,
+            "total_ovr": 7,
             "imgBase": "https://riftbound.gg/images/cards/",
-            "legend_count": 4,
+            "legend_count": 2,
             "leyendas": [
                 {
                     "name": "Lux",
                     "img": null
                 },
                 {
-                    "name": "Illaoi",
-                    "img": null
-                },
-                {
-                    "name": "Tryndamere",
-                    "img": null
-                },
-                {
-                    "name": "Heimerdinger",
+                    "name": "Singed",
                     "img": null
                 }
             ],
@@ -685,7 +677,19 @@
             "ovr_breakdown": [
                 {
                     "tipo": "Alt-Art",
-                    "cantidad": 93,
+                    "cantidad": 6,
+                    "numeracion": "",
+                    "notas": ""
+                },
+                {
+                    "tipo": "OVR base",
+                    "cantidad": 1,
+                    "numeracion": "",
+                    "notas": ""
+                },
+                {
+                    "tipo": "OVR con firma",
+                    "cantidad": 0,
                     "numeracion": "",
                     "notas": ""
                 }
@@ -717,7 +721,7 @@
                     "desc": "Introduce elementos y personajes del universo clásico de League of Legends."
                 }
             ],
-            "released": false
+            "released": true
         },
         "reckoning": {
             "id": "reckoning",

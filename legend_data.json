@@ -332,5 +332,17 @@
             "title": "Bashful Bloom",
             "number": "001"
         }
+    },
+    "legacy": {
+        "Lux": {
+            "img": "https://static.dotgg.gg/riftbound/cards/LGC-223.webp",
+            "title": "Light of Demacia",
+            "number": "223"
+        },
+        "Singed": {
+            "img": "https://static.dotgg.gg/riftbound/cards/LGC-205.webp",
+            "title": "Mad Chemist",
+            "number": "205"
+        }
     }
 }
