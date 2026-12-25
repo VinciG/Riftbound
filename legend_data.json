@@ -344,5 +344,12 @@
             "title": "Mad Chemist",
             "number": "205"
         }
+    },
+    "worlds_2026": {
+        "Yasuo": {
+            "img": "https://static.dotgg.gg/riftbound/cards/OGN-259-W26-P.webp",
+            "title": "Unforgiven (Worlds 2026)",
+            "number": "259"
+        }
     }
 }

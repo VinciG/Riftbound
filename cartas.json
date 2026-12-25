@@ -7,9 +7,9 @@
             "color": "#3ecf8e",
             "date": "Octubre 2025",
             "cartas_reveladas": 432,
-            "total": 453,
+            "total": 452,
             "total_base": 352,
-            "total_ovr": 101,
+            "total_ovr": 100,
             "imgBase": "https://riftbound.gg/images/cards/",
             "legend_count": 16,
             "leyendas": [
@@ -104,7 +104,7 @@
                 },
                 {
                     "tipo": "OVR base",
-                    "cantidad": 50,
+                    "cantidad": 49,
                     "numeracion": "",
                     "notas": ""
                 },
@@ -519,9 +519,9 @@
             "set_number": 5,
             "date": "Octubre 2026",
             "cartas_reveladas": 238,
-            "total": 276,
+            "total": 273,
             "total_base": 180,
-            "total_ovr": 96,
+            "total_ovr": 93,
             "imgBase": "https://riftbound.gg/images/cards/",
             "legend_count": 9,
             "leyendas": [
@@ -584,7 +584,7 @@
                 },
                 {
                     "tipo": "OVR base",
-                    "cantidad": 56,
+                    "cantidad": 53,
                     "numeracion": "",
                     "notas": ""
                 },
@@ -1081,6 +1081,49 @@
                 {
                     "tipo": "OVR base",
                     "cantidad": 5,
+                    "numeracion": "",
+                    "notas": ""
+                },
+                {
+                    "tipo": "OVR con firma",
+                    "cantidad": 0,
+                    "numeracion": "",
+                    "notas": ""
+                }
+            ],
+            "mecanicas": [],
+            "released": true
+        },
+        "worlds_2026": {
+            "id": "worlds_2026",
+            "abbr": "RAD",
+            "set_number": 12,
+            "color": "#e879a0",
+            "date": "",
+            "cartas_reveladas": 0,
+            "total": 4,
+            "total_base": 0,
+            "total_ovr": 4,
+            "imgBase": "",
+            "legend_count": 1,
+            "leyendas": [
+                {
+                    "name": "Yasuo",
+                    "img": null
+                }
+            ],
+            "productos": [],
+            "champion_decks": [],
+            "ovr_breakdown": [
+                {
+                    "tipo": "Alt-Art",
+                    "cantidad": 0,
+                    "numeracion": "",
+                    "notas": ""
+                },
+                {
+                    "tipo": "OVR base",
+                    "cantidad": 4,
                     "numeracion": "",
                     "notas": ""
                 },
